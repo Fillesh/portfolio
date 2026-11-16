@@ -76,6 +76,8 @@ const PORTFOLIO = {
     { name: 'A Bizzare Run', role: 'Tester', url: 'https://www.roblox.com/communities/103629467/A-Bizarre-Run-By-Current#!/about' },
     { name: 'Ordinary Sandbox', role: 'Content Creator', url: 'https://www.roblox.com/games/74776132397058/Ordinary-Sandbox' },
     { name: 'Morioh Madness', role: 'Content Creator', url: 'https://www.roblox.com/games/116178138460612/Morioh-Madness' },
+    { name: 'Ego', role: 'Tester', url: 'https://www.roblox.com/communities/35113845/Ego' },
+    { name: 'Devour Ego', role: 'Tester', url: 'https://www.roblox.com/games/112167310124630/ ' },
     { name: 'The Intruder', role: 'Contributor', url: 'https://www.roblox.com/games/8073154099/The-Intruder' },
     { name: 'The Intruder: Continuity', role: 'Developer', url: 'https://www.roblox.com/games/82171591239229/The-Intruder-Continuity' },
     { name: 'The Intruder: Continuity Roleplay', role: 'Contributor', url: 'https://www.roblox.com/games/119659092032634/The-Intruder-Continuity-Roleplay' },
@@ -96,8 +98,11 @@ const PORTFOLIO = {
     { name: 'Shonen Lock', role: 'Contributor', inDev: true },
     { name: 'Prodigy', role: 'Tester', inDev: true },
     { name: 'Lock On', role: 'Contributor', inDev: true },
+    { name: 'Neo Rebirth', role: 'Content Creator', inDev: true},
+    { name: 'Soccer Rivals 27', role: 'Content Creator', inDev: true},
     { name: 'Apex Strikers', role: 'Contributor', inDev: true },
-    { name: 'Lift an object', role: 'Tester', inDev: true }
+    { name: 'Lift an object', role: 'Tester', inDev: true },
+    { name: 'Obby but ur FAST', role: 'Creator', inDev: true },
   ],
 
   workNote: 'and much more!!',
