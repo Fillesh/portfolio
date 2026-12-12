@@ -72,6 +72,8 @@ const PORTFOLIO = {
     { name: 'Furry UGC Creator', role: 'Developer', url: 'https://www.roblox.com/games/86877445346146/Furry-UGC-Creator-Maker' },
     { name: 'STAND OUT', role: 'Content Creator', url: 'https://www.roblox.com/games/128828638194450/STAND-OUT' },
     { name: 'Anime Squadron', role: 'Content Creator', url: 'https://www.roblox.com/games/71132543521245/Anime-Squadron' },
+    { name: 'ZeroVerse Showdown', role: 'Lead Developer', url: 'https://www.roblox.com/games/134548663099575/ZeroVerse-Showdown' },
+    { name: 'Immortal-Komics', role: 'Tester', url: 'https://www.roblox.com/games/135662471981703/Immortal-Komics' },
     { name: 'Bahkruums', role: 'Contributor', url: 'https://www.roblox.com/games/91698952875688/Bahkruums' },
     { name: 'A Bizzare Run', role: 'Tester', url: 'https://www.roblox.com/communities/103629467/A-Bizarre-Run-By-Current#!/about' },
     { name: 'Ordinary Sandbox', role: 'Content Creator', url: 'https://www.roblox.com/games/74776132397058/Ordinary-Sandbox' },
