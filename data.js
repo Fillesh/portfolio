@@ -104,7 +104,6 @@ const PORTFOLIO = {
     { name: 'Lock On', role: 'Contributor', inDev: true },
     { name: 'Neo Rebirth', role: 'Content Creator', inDev: true},
     { name: 'Soccer Rivals 27', role: 'Content Creator', inDev: true},
-    { name: 'Apex Strikers', role: 'Contributor', inDev: true },
     { name: 'Lift an object', role: 'Tester', inDev: true },
     { name: 'Obby but ur FAST', role: 'Creator', inDev: true },
   ],
