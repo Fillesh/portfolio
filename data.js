@@ -97,6 +97,7 @@ const PORTFOLIO = {
     { name: '+1 Clap Per Click', role: 'Contributor', url: 'https://www.roblox.com/games/100042356384054/1-Clap-Per-Click' },
     { name: 'All In Anime', role: 'Content Creator', url: 'https://www.roblox.com/games/94573621351052/All-In-Anime' },
     { name: 'Offbeat Adventures', role: 'Tester', url: 'https://www.roblox.com/games/83283658890978/Offbeat-Adventures', inDev: true },
+    { name: 'AniForce', role: 'Content Creator', inDev: true },
     { name: 'Uma Magicians', role: 'Contributor', inDev: true },
     { name: 'Project Genius', role: 'Developer', inDev: true },
     { name: 'Shonen Lock', role: 'Contributor', inDev: true },
