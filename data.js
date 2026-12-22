@@ -75,6 +75,7 @@ const PORTFOLIO = {
     { name: 'ZeroVerse Showdown', role: 'Lead Developer', url: 'https://www.roblox.com/games/134548663099575/ZeroVerse-Showdown' },
     { name: 'Immortal-Komics', role: 'Tester', url: 'https://www.roblox.com/games/135662471981703/Immortal-Komics' },
     { name: 'Bahkruums', role: 'Contributor', url: 'https://www.roblox.com/games/91698952875688/Bahkruums' },
+    { name: 'Fiction Battlegrounds', role: 'Tester', url: 'https://www.roblox.com/games/121383396916457/Fiction-Battlegrounds' },
     { name: 'A Bizzare Run', role: 'Tester', url: 'https://www.roblox.com/communities/103629467/A-Bizarre-Run-By-Current#!/about' },
     { name: 'Ordinary Sandbox', role: 'Content Creator', url: 'https://www.roblox.com/games/74776132397058/Ordinary-Sandbox' },
     { name: 'Morioh Madness', role: 'Content Creator', url: 'https://www.roblox.com/games/116178138460612/Morioh-Madness' },
